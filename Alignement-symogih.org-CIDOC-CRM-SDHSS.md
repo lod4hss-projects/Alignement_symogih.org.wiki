@@ -1,6 +1,4 @@
-# Alignement symogih.org CIDOC CRM SDHSS
-
-## Documentation
+# Documentation
 
 * [Ancienne documentation (forum)](http://forum.dataforhistory.org/forum/49)
 * [Synthèse des choix épistémologiques](https://ontome.net/namespace/11)
@@ -13,7 +11,7 @@ Mika Peter, Aldo Gangemi, « Descriptions of social relations », in Proceedings
 Masolo C. et al., « Social Roles and their Descriptions. », in Principles of Knowledge Representation and Reasoning: Proceedings of the Ninth International Conference (KR2004), Whistler, Canada, June 2-5, 2004, 2004, 267‑77, http://www.aaai.org/Library/KR/2004/kr04-029.php
     * [Diapos 38, 39-40, 50](http://phn-wiki.ish-lyon.cnrs.fr/lib/exe/fetch.php?media=fairdata:beretta_historical_epistemology_and_foundational_ontologies_sherd.pdf)
 
-## Méthode (2019)
+# Méthode (2019)
 
 * Faire un tour de toutes les classes d'objets pour vérifier si l'alignement proposé est pertinent avant d'aligner les types d'information.
 * Conserver et mettre à jour l'espace de noms symogih qui exprime le modèle des données tel qu'il est dans la BHP (miroir). Si un type d'information ou de contenu est créé dans la BHP, il est ajouté dans cet espace de noms.
@@ -27,14 +25,61 @@ Masolo C. et al., « Social Roles and their Descriptions. », in Principles of K
 * Éviter de créer des classes "sans instance". Une classe publiée dans OntoME est virtuellement utilisable.
 * Il est important de distinguer le modèle des instances. Des instances pourraient avoir été créées sans considérer la notice du TyIn et ne pas être en adéquation avec l'alignement proposé pour le modèle. Si l'erreur provient du producteur, il faudra lui proposer de corriger ses données. Si l'erreur provient d'une notice imprécise ou pouvant prêter à confusion (TyIn7 par ex), il est envisageable de diviser un TyIn en plusieurs classes reflétant les instances.
 
-## État des lieux juin 2020
+# État des lieux juin 2020
 
 * Les objets et types d'information ont été importés et nettoyés dans l'espace de noms de symogih.org : https://ontome.net/namespace/2
 * Les relations d'alignement seront créées dans l'espace de noms d'alignement : https://ontome.net/namespace/80
 * Les range des types d'informations ont été complétés et mis à jour.
 * Les rôles des types d'information ont été doublés si les ranges prévus n'étaient pas regroupables en une classe immédiatement supérieure (par exemple pour Info et AbOb en range).
 
+# Scénarios comme exemple d'application du modèle
 
+## La carrière d'un dirigeant d'entreprise 
+
+## La carrière d'un professeur des Universités
+
+Exemple de Charles Appleton :
+* http://siprojuris.symogih.org/siprojuris/enseignant/44315
+* https://bhp.ish-lyon.cnrs.fr/informations.php?concat_key=Actr44315  
+
+* Il soutient son doctorat en 1871 : https://bhp.ish-lyon.cnrs.fr/informations.php?action=display&id=116099
+    * TyIn145 : Passage d'un examen -> événement physico-social, dimension spatiale
+
+* Il obtient la qualité de Docteur en droit en 1871 : https://bhp.ish-lyon.cnrs.fr/informations.php?action=display&id=116473
+    * TyIn11 : Obtenir une qualité -> événement social
+
+Proposition : 
+* TyIn145 subClassOf E65 Creation (E7 et E63)
+* TyIn11 subClassOf C2 Social Event
+* TyIn145 P43_is_setting_for TyIn11
+   
+Passage d'un examen est une Creation dans la mesure où cette sous-classe d'Activity produit un objet conceptuel de classe propositional object: la proposition créé est que "Charles est désormais docteur".<br>
+Confome au CRM -> l'objet propositionnel produit et qui devient valide dans les représentations.
+
+## Enseigner comme activité et comme qualité
+
+* Il obtient la qualité d'Agrégé des facultés de droit en 1875 : https://bhp.ish-lyon.cnrs.fr/informations.php?action=display&id=115413
+    * TyIn11 : Obtenir une qualité
+
+* Qualité (obtenir une): Licencié en droit, par : Faculté de droit de Rennes                                   
+
+* Audibert, Adrien, Charles - Passage d'un examen
+* Appleton, Charles - Passage d'un examen
+* Appleton, Charles - Qualité (obtenir une): Docteur en droit
+* Appleton, Charles - Qualité (obtenir une): Agrégé des facultés de droit (sans mention de spécialité)
+* Appleton, Charles - Enseigne : –, auprès de : Faculté de droit de Rennes
+* Appleton, Charles - Enseigne : Droit romain, auprès de : Faculté de droit de Lyon
+* Appleton, Charles - Enseigne : Droit romain, auprès de : Faculté de droit de Lyon
+* Appleton, Charles - Enseigne : Droit des gens, auprès de : Faculté de droit de Lyon
+* Appleton, Charles - Enseigne : Pandectes, auprès de : Faculté de droit de Lyon
+* Appleton, Charles - Enseigne : Éléments du droit constitutionnel, auprès de : Faculté de droit de Lyon
+* Josserand, Louis, Etienne - Passage d'un examen
+* Appleton, Charles - Enseigne : Épigraphie juridique, auprès de : Faculté de droit de Lyon
+
+###  L'exemple de 'Galilée'
+
+* Un mathématicien et astrologue exerce à la maison une activité d'enseignement (C4 Phase avec un type ou sous-classe spécifique).
+* Comme il commence à acquérir un certain renom, l'Université décide de lui créer un chaire (classes ... ?).
 
 
 
