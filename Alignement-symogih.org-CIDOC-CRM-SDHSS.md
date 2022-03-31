@@ -32,6 +32,26 @@ Masolo C. et al., « Social Roles and their Descriptions. », in Principles of K
 * Les range des types d'informations ont été complétés et mis à jour.
 * Les rôles des types d'information ont été doublés si les ranges prévus n'étaient pas regroupables en une classe immédiatement supérieure (par exemple pour Info et AbOb en range).
 
+# Espaces de noms
+## Espaces de noms d'alignement
+| Préfixe | Espace de noms                                                                               |
+|---------|----------------------------------------------------------------------------------------------|
+| sym     | [Ontologie symogih.org](https://ontome.net/namespace/2)                                      |
+| symcrm  | [Alignement de symogih.org vers le CIDOC CRM](https://ontome.net/namespace/80)               |
+
+## Espaces de noms de référence
+| Préfixe | Espace de noms                                                                               |
+|---------|----------------------------------------------------------------------------------------------|
+| crm     | [CIDOC CRM 6.2](https://ontome.net/namespace/1)                                              |
+| crmba   | [CRMba 1.4](https://ontome.net/namespace/114)                                                |
+| crmdig  | [CRMdig 3.2](https://ontome.net/namespace/47)                                                |
+| frbroo  | [FRBRoo 2.4](https://ontome.net/namespace/6)                                                 |
+| sdh     | [SDHSS Top-level ongoing](https://ontome.net/namespace/3)                                    |
+| sdh-so  | [SDHSS Social, legal and economic life ongoing](https://ontome.net/namespace/112)            |
+| sdh-sls | [SDHSS Social Life – Specific Aspects](https://ontome.net/namespace/160)                     |
+| sdh-int | [SDHSS Intelectual and literary life ongoing](https://ontome.net/namespace/74)               |
+| crm-sup | [SDHSS CRM Supplement for controlled vocabularies ongoing](https://ontome.net/namespace/110) |
+
 # Scénarios comme exemple d'application du modèle
 
 ## La carrière d'un dirigeant d'entreprise 
