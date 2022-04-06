@@ -1,1 +1,7 @@
-Welcome to the Alignement_symogih.org wiki!
+# Contenu
+
+Ces pages compilent la documentation sur le projet de migration des données de la Base d'hébergement de projet de symogih.org vers Geovistory.
+Ce projet se décompose en plusieurs parties :
+* L'alignement de l'ontologie de symogih.org vers le CIDOC CRM et SDHSS.
+* La correction et le nettoyage des données de la BHP.
+* Le choix des jeux de données à migrer.
