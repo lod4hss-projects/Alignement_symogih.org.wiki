@@ -46,6 +46,7 @@ Masolo C. et al., « Social Roles and their Descriptions. », in Principles of K
 | crmba   | [CRMba 1.4](https://ontome.net/namespace/114)                                                |
 | crmdig  | [CRMdig 3.2](https://ontome.net/namespace/47)                                                |
 | frbroo  | [FRBRoo 2.4](https://ontome.net/namespace/6)                                                 |
+| lrmoo   | Version 0.7 draft non encore officielle
 | sdh     | [SDHSS Top-level ongoing](https://ontome.net/namespace/3)                                    |
 | sdh-so  | [SDHSS Social, legal and economic life ongoing](https://ontome.net/namespace/112)            |
 | sdh-sls | [SDHSS Social Life – Specific Aspects](https://ontome.net/namespace/160)                     |
