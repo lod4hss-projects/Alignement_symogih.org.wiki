@@ -5,13 +5,16 @@
 
 # Objets
 
-* Dans la BHP, les instances étant "typées", on privilégiera l'alignement des types d'objet, sauf exception, voir ci-dessous.
+Dans la BHP, les instances étant "typées", on privilégiera l'alignement des types d'objet, sauf exception, voir ci-dessous.
+
+## Objets alignés directement
+### Bibl
+Les références bibliographiques n'ayant pas de type, on les alignera directement. Cf. [Issue #22](../../issues/22)
+### DiOb
+Les types d'objets numériques étant de vrais "types", il serait préférable de les considérer ainsi et d'utiliser un seul alignement pour tous ces objets en les typant. Cf. [Issue #27](../../issues/27)
+### DoUn
+Les types d'objets numériques étant de vrais "types", il serait préférable de les considérer ainsi et d'utiliser un seul alignement pour tous ces objets en les typant.
 
 ## Travail préliminaire
 
 * Ajouter des types aux instances qui n'en ont pas : [Issue #26](../../issues/26)
-
-## Exception
-
-* Les références bibliographiques n'ayant pas de type, on les alignera directement.
-* Les types d'objets numériques étant de vrais "types", il serait préférable de les considérer ainsi et d'utiliser un seul alignement pour tous ces objets en les typant.
