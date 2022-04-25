@@ -5,4 +5,8 @@
 
 # Objets
 
-* Dans la BHP, les instances étant "typées", seuls les types d'objet devront être alignés.
+* Dans la BHP, les instances étant "typées", on privilégiera l'alignement des types d'objet, sauf exception.
+
+## Travail préliminaire
+
+* Ajouter des types aux instances qui n'en ont pas : [Issue #26](../../issues/26)
