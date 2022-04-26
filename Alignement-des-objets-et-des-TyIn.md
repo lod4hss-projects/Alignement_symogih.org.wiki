@@ -9,7 +9,7 @@ Dans la BHP, les instances étant "typées", on privilégiera l'alignement des t
 
 ## Objets alignés directement
 ### Bibl
-Les références bibliographiques n'ayant pas de type, on les alignera directement. Cf. [Issue #22](../../issues/22)
+Les références bibliographiques n'ayant pas de type, on les alignera directement. Cf. [Issue #22](../issues/22)
 ### DiOb
 Les types d'objets numériques étant de vrais "types", il serait préférable de les considérer ainsi et d'utiliser un seul alignement pour tous ces objets en les typant. Cf. [Issue #27](../../issues/27)
 ### DoUn
