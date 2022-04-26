@@ -16,6 +16,8 @@ Les types d'objets numériques étant de vrais "types", il serait préférable d
 Les types d'unités documentaires étant de vrais "types", il serait préférable de les considérer ainsi et d'utiliser un seul alignement pour tous ces objets en les typant.
 ### ReAd
 Les types d'adresses de la ressource étant de vrais "types", il serait préférable de les considérer ainsi et d'utiliser un seul alignement pour tous ces objets en les typant.
+### NaPl
+Les types de lieux étant de vrais "types", il serait préférable de les considérer ainsi et d'utiliser un seul alignement pour tous ces objets en les typant.
 
 ## Travail préliminaire
 
