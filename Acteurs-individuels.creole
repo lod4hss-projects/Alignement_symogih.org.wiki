@@ -1,4 +1,6 @@
 
+## Effectifs des 'Actors' par type
+
 ``` sql
 SELECT t1.fk_abob_type_actor,
        t2.concat_standard_name,
