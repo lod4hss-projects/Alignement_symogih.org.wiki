@@ -1,6 +1,4 @@
-# Étapes d'importation
-
-## Importation des objets
+# Importation des objets
 
 1. Étape préliminaire : fermeture de la BHP en écriture (1er novembre 2022).
 2. Créer des projets Geovistory correspondants aux projets BHP et associer les utilisateurs des projets BHP aux projets Geovistory.
