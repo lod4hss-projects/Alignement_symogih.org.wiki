@@ -1,6 +1,6 @@
 
 
-`
+<syntaxhighlight lang="sql">
 SELECT t1.fk_abob_type_actor,
        t2.concat_standard_name,
        COUNT(*) AS eff
@@ -9,4 +9,4 @@ FROM bhp.actor t1
 GROUP BY t1.fk_abob_type_actor,
          t2.concat_standard_name
 ORDER BY eff DESC;
-`
+</syntaxhighlight>
