@@ -15,5 +15,6 @@ Ce projet se décompose en plusieurs parties :
     * [Scénarios comme exemple d'application du modèle](Scénarios-comme-exemple-d'application-du-modèle)
 * Migration des données
     * Exploration des données existantes
-        * [[Acteurs individuels|Acteurs-individuels]] (personnes, animaux, personnages symboliques)
+        * [[Acteurs-individuels|Acteurs individuels]] (personnes, animaux, personnages symboliques)
+        * [[Material Object]], les objects concrets
 
