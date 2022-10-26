@@ -13,8 +13,7 @@ Ce projet se décompose en plusieurs parties :
     * [Alignement des objets et des types d'information](Alignement-des-objets-et-des-TyIn)
     * [Relations n'apparaissant pas dans les TyIn ou les TyCo](Relations-n'apparaissant-pas-dans-les-TyIn-ou-les-TyCo)
     * [Scénarios comme exemple d'application du modèle](Scénarios-comme-exemple-d'application-du-modèle)
+* Migration des données
+    * Exploration des données existantes
+        * Acteurs individuels (personnes, animaux, personnages symboliques)
 
-
-# Migration des données
-
-##  Exploration des données existantes
