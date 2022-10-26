@@ -13,8 +13,9 @@ GROUP BY t1.fk_type_material_object,
 ORDER BY eff DESC;
 ```
 
-1054 | Objet individuel | 10859
+fk_type_material_object | concat_standard_name | eff
 -- | -- | --
+1054 | Objet individuel | 10859
 704 | Collection | 2266
 373
 291 | Article d'archives | 60
