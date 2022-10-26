@@ -14,7 +14,7 @@ Ce projet se décompose en plusieurs parties :
     * [Relations n'apparaissant pas dans les TyIn ou les TyCo](Relations-n'apparaissant-pas-dans-les-TyIn-ou-les-TyCo)
     * [Scénarios comme exemple d'application du modèle](Scénarios-comme-exemple-d'application-du-modèle)
 * Migration des données
-    * Exploration des données existantes
+    * [[Exploration des données existantes]]
         * [[Acteurs individuels]] (personnes, animaux, personnages symboliques)
         * [[Material Object]], les objects concrets
     * [[Étapes d'importation]]
