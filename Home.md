@@ -17,5 +17,5 @@ Ce projet se décompose en plusieurs parties :
     * Exploration des données existantes
         * [[Acteurs individuels]] (personnes, animaux, personnages symboliques)
         * [[Material Object]], les objects concrets
-    * [[Étapes d'importation|Étapes]]
+    * [[Étapes d'importation]]
 
