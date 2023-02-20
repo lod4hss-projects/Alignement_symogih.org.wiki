@@ -1,7 +1,10 @@
-# Importation des objets
+# Processus
 
 1. Étape préliminaire : fermeture de la BHP en écriture (1er novembre 2022).
-2. Créer des projets Geovistory correspondants aux projets BHP et associer les utilisateurs des projets BHP aux projets Geovistory.
+2. Dans un premier temps, un projet unique "Symogih - BHP" est créée dans la Toolbox de Geovistory pour accueillir l'ensemble des objets de la BHP. 
 3. Importer les objets.
-4. Si ces objets sont associés à un projet BHP, les associer aux projets Geovistory correspondants.
-5. Les utilisateurs pourront continuer à créer des objets et uniquement des objets en attendant que les informations soient importées.
+4. Importer les informations, les contenus et les autres relations.
+5. Vérification des données importées.
+6. Création des projets tels qu'ils existent dans la BHP et association des données correspondantes.
+
+L'ensemble du processus est documenté sur ce wiki dédié : https://github.com/geovistory/symogih/wiki
