@@ -5,6 +5,8 @@
 3. Importer les objets.
 4. Importer les informations, les contenus et les autres relations.
 5. Vérification des données importées.
-6. Création des projets tels qu'ils existent dans la BHP et association des données correspondantes.
+6. Archivage temporaire des données non conformes à l'alignement proposé.
+7. Création des projets tels qu'ils existent dans la BHP et association des données correspondantes.
+8. Examen des données non conformes archivées.
 
 L'ensemble du processus est documenté sur ce wiki dédié : https://github.com/geovistory/symogih/wiki
