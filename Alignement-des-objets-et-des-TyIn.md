@@ -9,7 +9,7 @@
 
 - Dans le modèle symogih.org utilisé par la BHP, les objets sont les différentes grandes classes de persistent item. On les retrouve dans le menu "Objets" et "Gazeteer" (objets localisés) de la BHP.
 - Les objets n'ont pas directement d'instance, celles-ci sont en fait des "types" (en langue symogih.org) des objets. Ainsi, un être humain est un "Acteur individuel" de type "Être humain".
-- Dans la plupart des cas, les objets ne sont pas forcément cohérents ontologiquement (ce n'était pas le but recherché). On privilégiera ainsi non pas d'aligner les objets mais leurs types, que l'on peut considérer comme des sous-classes. Ainsi, on alignera les [êtres humains](../../issues/10) et non les acteurs individuels (qui comprennent aussi les personnages de fiction).
+- Dans la plupart des cas, les objets ne sont pas forcément cohérents ontologiquement (ce n'était pas le but recherché). On privilégiera ainsi non pas d'aligner les objets mais leurs types, que l'on peut considérer comme des sous-classes. Ainsi, on alignera les [êtres humains](../issues/10) et non les acteurs individuels (qui comprennent aussi les personnages de fiction).
 - Mais certains objets pourraient être alignés directement et typés (en langue CIDOC CRM), voir ci-dessous.
 
 ## Objets alignés directement
