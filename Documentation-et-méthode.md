@@ -33,7 +33,7 @@ Masolo C. et al., « Social Roles and their Descriptions. », in Principles of K
 * Les rôles des types d'information ont été doublés si les ranges prévus n'étaient pas regroupables en une classe immédiatement supérieure (par exemple pour Info et AbOb en range).
 
 # Espaces de noms
-## Espaces de noms d'alignement
+## Espaces de noms d'alignement (mise à jour 10/2026)
 | Préfixe | Espace de noms                                                                               |
 |---------|----------------------------------------------------------------------------------------------|
 | sym     | [Ontologie symogih.org](https://ontome.net/namespace/2)                                      |
@@ -42,13 +42,13 @@ Masolo C. et al., « Social Roles and their Descriptions. », in Principles of K
 ## Espaces de noms de référence
 | Préfixe | Espace de noms                                                                               |
 |---------|----------------------------------------------------------------------------------------------|
-| crm     | [CIDOC CRM 6.2](https://ontome.net/namespace/1)                                              |
-| crmba   | [CRMba 1.4](https://ontome.net/namespace/114)                                                |
-| crmdig  | [CRMdig 3.2](https://ontome.net/namespace/47)                                                |
-| frbroo  | [FRBRoo 2.4](https://ontome.net/namespace/6)                                                 |
-| lrmoo   | LRMoo 0.7 draft, version ongoing non utilisable en l'état                                    |
-| sdh     | [SDHSS Top-level ongoing](https://ontome.net/namespace/3)                                    |
-| sdh-so  | [SDHSS Social, legal and economic life ongoing](https://ontome.net/namespace/112)            |
-| sdh-sls | [SDHSS Social Life – Specific Aspects](https://ontome.net/namespace/160)                     |
-| sdh-int | [SDHSS Intelectual and literary life ongoing](https://ontome.net/namespace/74)               |
-| crm-sup | [SDHSS CRM Supplement for controlled vocabularies ongoing](https://ontome.net/namespace/110) |
+| crm     | [CIDOC CRM 7.1.3](https://ontome.net/namespace/188)                                              |
+| --crmba--   | --[CRMba 1.4](https://ontome.net/namespace/114)--                                                |
+| crmdig  | CRMdig 5.0. En cours de mise à jour dans OntoME |
+| --frbroo--  | --[FRBRoo 2.4](https://ontome.net/namespace/6)--                                                 |
+| lrmoo   | [LRMoo 1.1.1](https://ontome.net/namespace/423) |
+| sdh     | [SDHSS Core](https://ontome.net/namespace/3). Version ongoing, privilégier la future version publiée. |
+| sdh-slc  | [SDHSS Social Life Core](https://ontome.net/namespace/112). Version ongoing, privilégier la future version publiée. |
+| sdh-sls | [SDHSS Social Life – Specific Aspects](https://ontome.net/namespace/160). Version ongoing, privilégier la future version publiée.                     |
+| sdh-info | [SDHSS Information Sources and Metadata](https://ontome.net/namespace/74). Version ongoing, privilégier la future version publiée.              |
+| crm-sup | [SDHSS CRM Supplement](https://ontome.net/namespace/110). Version ongoing, privilégier la future version publiée. |
