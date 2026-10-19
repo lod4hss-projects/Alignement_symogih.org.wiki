@@ -43,9 +43,9 @@ Masolo C. et al., « Social Roles and their Descriptions. », in Principles of K
 | Préfixe | Espace de noms                                                                               |
 |---------|----------------------------------------------------------------------------------------------|
 | crm     | [CIDOC CRM 7.1.3](https://ontome.net/namespace/188)                                              |
-| --crmba--   | --[CRMba 1.4](https://ontome.net/namespace/114)--                                                |
+| ~~crmba~~   | ~~[CRMba 1.4](https://ontome.net/namespace/114)~~            |
 | crmdig  | CRMdig 5.0. En cours de mise à jour dans OntoME |
-| --frbroo--  | --[FRBRoo 2.4](https://ontome.net/namespace/6)--                                                 |
+| ~~frbroo~~  | ~~[FRBRoo 2.4](https://ontome.net/namespace/6)~~                                                 |
 | lrmoo   | [LRMoo 1.1.1](https://ontome.net/namespace/423) |
 | sdh     | [SDHSS Core](https://ontome.net/namespace/3). Version ongoing, privilégier la future version publiée. |
 | sdh-slc  | [SDHSS Social Life Core](https://ontome.net/namespace/112). Version ongoing, privilégier la future version publiée. |
